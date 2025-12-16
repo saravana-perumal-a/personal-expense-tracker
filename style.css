@@ -1,0 +1,71 @@
+body {
+    font-family: Arial, sans-serif;
+    background: black;
+}
+
+.container {
+    width: 400px;
+    margin: 20px auto;
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+h1, h3 {
+    text-align: center;
+}
+
+.balance-box {
+    background: #e3f2fd;
+    padding: 10px;
+    border-radius: 6px;
+    text-align: center;
+}
+
+.summary {
+    display: flex;
+    justify-content: space-between;
+}
+
+form input, form select, form button {
+    width: 100%;
+    padding: 8px;
+    margin: 8px 0;
+}
+
+.type {
+    display: flex;
+    justify-content: space-around;
+}
+
+button {
+    background: #1976d2;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #0d47a1;
+}
+
+#transaction-list {
+    list-style: none;
+    padding: 0;
+}
+
+#transaction-list li {
+    display: flex;
+    justify-content: space-between;
+    padding: 6px;
+    margin: 4px 0;
+    border-radius: 4px;
+}
+
+.income {
+    background: #c8e6c9;
+}
+
+.expense {
+    background: #ffcdd2;
+}
